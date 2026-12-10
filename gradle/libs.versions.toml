@@ -1,19 +1,19 @@
 [versions]
 #plugins
-agp = "9.4.0"
+agp = "9.5.3"
 
 #libraries
-coreKtx = "1.19.0"
+coreKtx = "1.19.1"
 appcompat = "1.8.0"
 material = "1.14.0"
 constraintLayout = "2.2.2"
 lifecycleExtensions = "2.2.0"
-lifecycleKtx = "2.11.0"
+lifecycleKtx = "2.11.1"
 junit = "4.13.2"
 androidxJunit = "1.3.0"
 espressoCore = "3.7.0"
-androidUtilities = "4.18.0"  # for Sample
-androidBinding = "1.16.2"    # for Sample
+androidUtilities = "4.18.1"  # for Sample
+androidBinding = "1.16.3"    # for Sample
 
 [libraries]
 coreKtx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
