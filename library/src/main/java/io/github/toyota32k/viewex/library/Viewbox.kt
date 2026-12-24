@@ -48,8 +48,8 @@ open class Viewbox
         for (view in children) {
             var scale = if(expandable) Float.MAX_VALUE else 1f
             val lp = view.layoutParams as? FrameLayout.LayoutParams
-            val mVert = lp?.run { leftMargin + rightMargin } ?: 0
-            val mHorz = lp?.run { topMargin + bottomMargin } ?: 0
+            val mHorz = lp?.run { leftMargin + rightMargin } ?: 0
+            val mVert = lp?.run { topMargin + bottomMargin } ?: 0
             val w = max((width - mHorz).toFloat(), 1f)
             val h = max((height - mVert).toFloat(), 1f)
             if (view.measuredWidth > w || expandable) {
